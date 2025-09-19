@@ -13,6 +13,7 @@ server.use(jsonServer.defaults());
 
 const SECRET_KEY = '123456789'
 
+
 function createToken(payload, expiresIn = '12h') {
   return jwt.sign(payload, SECRET_KEY, { expiresIn })
 }
